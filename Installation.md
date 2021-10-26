@@ -21,6 +21,6 @@ Si vous souhaitez utiliser la raspberry via sa carte wifi (et non l'interface et
 Vous pouvez ensuite redémarrer le système :  
 `reboot`  
 
-Lors du priochain redémarrage, environ 3/4 minutes après le démarrage de la raspberry, des informations s'afficheront à l'écran, notamment son adresse IP.  
-Utilisez un autre appareil connecté sur le même réseau local pour naviguer sur cette page (`http://xx.xx.xx.xx:5000/`), vous y trouverez de quoi configurer les horaires que vous souhaitez afficher  
+Lors du prochain redémarrage, environ 3/4 minutes après le démarrage de la raspberry, des informations s'afficheront à l'écran, notamment son adresse IP.  
+Utilisez un autre appareil connecté sur le même réseau local pour naviguer sur cette page (`http://adresse.ip:port/`), vous y trouverez de quoi configurer les horaires que vous souhaitez afficher  
 Si vous ne parvenez pas à atteindre cette page, vérifiez les paramètres du pare-feu de votre box.
